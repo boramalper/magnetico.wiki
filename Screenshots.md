@@ -3,8 +3,8 @@ Screenshots
 
 magneticow v0.1.0
 -----------------
-![homepage](https://imgur.com/pYEGIha.png)
+![homepage](https://imgur.com/64yD3qN.png)
 
-![search](https://imgur.com/X3tssjH.png)
+![search](https://imgur.com/4xjs358.png)
 
-![metadata](https://imgur.com/tCz3qJj.png)
+![metadata](https://imgur.com/l3ThPei.png)
