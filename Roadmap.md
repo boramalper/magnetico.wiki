@@ -8,6 +8,7 @@
 ## for v0.2.0
 ### magneticod
 * Add command-line interface for setting custom ports and addresses.
+
   **Considerations:**
   * For the UDP socket it's obviously needed, but do we also need this for temporary TCP sockets which connects to a remote peer?
 
