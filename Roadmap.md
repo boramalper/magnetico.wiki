@@ -1,5 +1,3 @@
-# Roadmap
-
 ## for v0.2.1
 ### magneticod
 * Fix issue #3.
