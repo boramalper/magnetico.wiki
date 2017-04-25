@@ -1,3 +1,5 @@
+**Ignore version numbers...**
+
 ## for v0.2.1
 ### magneticod
 * Fix issue #3.
@@ -11,15 +13,6 @@
   * Check if our primitive congestion control based on `PermissionError` will still work.
 
 ### magneticow
-* Make search faster!
-
-  **Considerations:**
-  * Consider [Whoosh](https://whoosh.readthedocs.io/en/latest/), stick to SQLite if in doubt.
-    * We must also consider how to keep Whoosh index up to date as new torrents are being discovered.
-    * Also, should we save the Whoosh index to disk or create it every single time **magneticow** starts. The latter
-      gives us greater flexibility (at least until we reach v1.0.0) meanwhile it can cause really long startup times
-      as well.
-
 * Create RSS files.
 
   **Thoughts:**
