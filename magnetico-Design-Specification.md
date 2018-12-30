@@ -1,5 +1,3 @@
-# magnetico Design Specification
-
 [![GoDoc](https://godoc.org/github.com/boramalper/magnetico?status.svg)](https://godoc.org/github.com/boramalper/magnetico)
 
 ## Go Programming Guidelines
