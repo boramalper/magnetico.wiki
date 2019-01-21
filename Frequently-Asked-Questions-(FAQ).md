@@ -13,3 +13,31 @@ Skim through [BEP 5: DHT Protocol](https://github.com/boramalper/magnetico/wiki/
 
 **magnetico** does [*"fairly egregious bittorrent spec violations"*](https://news.ycombinator.com/item?id=14021901) which is completely unsustainable in the long run. Therefore, I am working on [BEP 51: DHT Infohash Indexing](https://github.com/boramalper/magnetico/wiki/BEP-51:-DHT-Infohash-Indexing) which directly addresses our use-case.
 
+## How does it perform the first connection? What is the "starting point" to crawl the DHT?
+
+[**Bootstrapping nodes**](https://github.com/boramalper/magnetico/search?q=bootstrapping&unscoped_q=bootstrapping), which serve at a well-known address (such as a domain), and available almost always.
+
+From [v0.7.2](https://github.com/boramalper/magnetico/blob/v0.7.2/cmd/magneticod/dht/mainline/service.go#L101):
+
+```go
+	bootstrappingNodes := []string{
+		"router.bittorrent.com:6881",
+		"dht.transmissionbt.com:6881",
+		"dht.libtorrent.org:25401",
+	}
+```
+
+## How big is the DHT?
+
+I have no clue, but some people have reached ten millions as I know of.
+
+## Is there an "end" to the process whereby it only then needs to load newly posted torrents (like Bitcoin) or is it kind of an endless process?
+
+The latter, "it's kind of an endless process." DHT is not as structured as Bitcoin blockchain so there is no way -at least currently- for anyone to keep track of "new" torrents.
+
+## Is there a way to reliably backup and restore the database in case I need to change server and want to use all the content it's already downloaded in advance?
+
+You can always copy the content of your `~/.local/share/magneticod` directory (which contains an SQLite database, named "database.sqlite3" [how creative huh]).
+
+Of course this is not a proper solution since you might as well want to migrate between different database engines (such as from SQLite to PostgreSQL), for which there is currently no solution (because only SQLite is supported). An export & import mechanism shall be implemented in future, see #187.
+
