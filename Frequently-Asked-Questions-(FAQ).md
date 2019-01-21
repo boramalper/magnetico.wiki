@@ -1,5 +1,3 @@
-# Frequently Asked Questions (FAQ)
-
 ## How does magnetico fetch metadata of torrents from DHT nodes?
 
 Skim through [BEP 5: DHT Protocol](https://github.com/boramalper/magnetico/wiki/BEP-5:-DHT-Protocol) first.
