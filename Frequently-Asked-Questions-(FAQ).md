@@ -29,7 +29,7 @@ From [v0.7.2](https://github.com/boramalper/magnetico/blob/v0.7.2/cmd/magneticod
 
 ## How big is the DHT?
 
-I have no clue, but some people have reached ten millions as I know of.
+I have no clue, but some people have reached ten million torrents as I know of.
 
 ## Is there an "end" to the process whereby it only then needs to load newly posted torrents (like Bitcoin) or is it kind of an endless process?
 
@@ -40,4 +40,10 @@ The latter, "it's kind of an endless process." DHT is not as structured as Bitco
 You can always copy the content of your `~/.local/share/magneticod` directory (which contains an SQLite database, named "database.sqlite3" [how creative huh]).
 
 Of course this is not a proper solution since you might as well want to migrate between different database engines (such as from SQLite to PostgreSQL), for which there is currently no solution (because only SQLite is supported). An export & import mechanism shall be implemented in future, see #187.
+
+## How to "submit" new torrents?
+> Is it also possible to submit (or start broadcasting) a new torrent (*i.e.* magnet link) without the use of a central torrent site, so that **magnetico** can discover it? [...] Do magnet links only become discoverable once it they have been shared and are being used?
+
+I think the answer to the question is that indeed -unfortunately- magnet links become discoverable only once they have been shared and are being used, at least currently. Once we implement [BEP 51: DHT Indexing](https://github.com/boramalper/magnetico/wiki/BEP-51:-DHT-Infohash-Indexing) support, I believe it would be much more likely to "traverse" the DHT as a whole and thus discover newly added (even not so active) torrents too, but only time will show as things might now always work as devised in social networks...
+
 
