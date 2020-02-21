@@ -1,11 +1,11 @@
 :BEP: 32
 :Title: BitTorrent DHT Extensions for IPv6
-:Version: b0f04e1bfb9f04da2590370c8dcd46b58f35b45b
-:Last-Modified: Fri Nov 20 17:16:34 2009 +0000
+:Version: 9c5c1dd1b372016e05af84fb34fccac6752ef54a
+:Last-Modified: Thu Jul 21 10:45:38 2016 -0400
 :Author:  Juliusz Chroboczek <jch@pps.jussieu.fr>
 :Status:  Draft
 :Type:    Standards Track
-:Requires: `5 <https://github.com/boramalper/magnetico/wiki/BEP-5:-DHT-Protocol>`_
+:Requires: 5
 :Content-Type: text/x-rst
 :Created: 14-Oct-2009
 :Post-History: 15-Oct-2009: Promote same ID in IPv6 and IPv4 nodes. Drop values6. Added some rationales
@@ -307,3 +307,14 @@ Copyright
 =========
 
 This document is in the public domain.
+
+
+..
+   Local Variables:
+   mode: indented-text
+   indent-tabs-mode: nil
+   sentence-end-double-space: t
+   fill-column: 70
+   coding: utf-8
+   End:
+
