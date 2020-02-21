@@ -1,7 +1,7 @@
 :BEP: 33
 :Title: DHT Scrapes
-:Version: 3e3c9c1f9a5271fc6be005320abbf140999ec225
-:Last-Modified: Tue Mar 2 00:15:00 2010 +0000
+:Version: 9c5c1dd1b372016e05af84fb34fccac6752ef54a
+:Last-Modified: Thu Jul 21 10:45:38 2016 -0400
 :Author:  The 8472
 :Status:  Draft
 :Type:    Standards Track
@@ -13,7 +13,7 @@
 Abstract
 ========
 
-This BEP specifies an extension to the BitTorrent DHT (`BEP 5 <https://github.com/boramalper/magnetico/wiki/BEP-5:-DHT-Protocol>`_) to support scrapes via distributed counting based on bloom filters.
+This BEP specifies an extension to the BitTorrent DHT (BEP 5) to support scrapes via distributed counting based on bloom filters.
 
 Rationale
 =========
@@ -190,3 +190,16 @@ Copyright
 =========
 
 This document has been placed in the public domain.
+
+
+
+..
+   Local Variables:
+   mode: indented-text
+   indent-tabs-mode: nil
+   sentence-end-double-space: t
+   fill-column: 70
+   coding: utf-8
+   End:
+
+
