@@ -1,7 +1,7 @@
 :BEP: 5
 :Title: DHT Protocol
-:Version: 369b2bc90d29397f18f6a51ce517f65780cc0b13
-:Last-Modified: Mon May 1 15:42:08 2017 -0700
+:Version: aa944d9e2faf989cbb4b1bad5ec130b9f22631d9
+:Last-Modified: Tue Jan 21 15:59:05 2020 -0800
 :Author:  Andrew Loewenstern <drue@bittorrent.com>, Arvid Norberg <arvid@bittorrent.com>
 :Status:  Accepted
 :Type:    Standards Track
@@ -173,7 +173,7 @@ automatically add this node to clients routing tables.
 ::
 
   nodes = [["<host>", <port>], ["<host>", <port>], ...]
-  nodes = [["127.0.0.1", 6881], ["your.router.node", 4804]]
+  nodes = [["127.0.0.1", 6881], ["your.router.node", 4804], ["2001:db8:100:0:d5c8:db3f:995e:c0f7", 1941]]
 
   
 
@@ -405,8 +405,7 @@ Example Packets:
 ::
 
   announce_peers Query = {"t":"aa", "y":"q", "q":"announce_peer", "a": {"id":"abcdefghij0123456789", "implied_port": 1, "info_hash":"mnopqrstuvwxyz123456", "port": 6881, "token": "aoeusnth"}}
-  bencoded = d1:ad2:id20:abcdefghij01234567899:info_hash20:<br />
-  mnopqrstuvwxyz1234564:porti6881e5:token8:aoeusnthe1:q13:announce_peer1:t2:aa1:y1:qe
+  bencoded = d1:ad2:id20:abcdefghij012345678912:implied_porti1e9:info_hash20:mnopqrstuvwxyz1234564:porti6881e5:token8:aoeusnthe1:q13:announce_peer1:t2:aa1:y1:qe
 
 
 ::
